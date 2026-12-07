@@ -1,0 +1,206 @@
+export interface Doctor {
+  id: string;
+  name: string;
+  role: string;
+  department: string;
+  experience: string;
+  fee: string;
+  rating: string;
+  reviews: number;
+  image: string;
+  selectValue: string;
+}
+
+export const CLINIC_INFO = {
+  name: "Baby Memorial Hospital",
+  phone: "+91 98765 43210",
+  phoneHref: "+919876543210",
+  email: "hello@babymemorialhospital.com",
+  addressLine1: "24 Wellness Avenue, Indiranagar",
+  addressLine2: "Bengaluru 560038",
+  address: "24 Wellness Avenue, Indiranagar, Bengaluru 560038",
+  hours: "Mon - Sat, 9:00 AM - 7:00 PM",
+  emergency: "+91 98765 00000",
+  emergencyHref: "+919876500000",
+};
+
+export const DOCTORS: Doctor[] = [
+  {
+    id: "meera-iyer",
+    name: "Dr. Meera Iyer",
+    role: "Cardiologist",
+    department: "Cardiology",
+    experience: "12 yrs exp",
+    fee: "₹800",
+    rating: "4.9",
+    reviews: 320,
+    image: "/assets/doctor-sarah.jpg",
+    selectValue: "Dr. Meera Iyer - Cardiologist",
+  },
+  {
+    id: "arjun-mehta",
+    name: "Dr. Arjun Mehta",
+    role: "General Physician",
+    department: "General Medicine",
+    experience: "9 yrs exp",
+    fee: "₹400",
+    rating: "4.8",
+    reviews: 280,
+    image: "/assets/doctor-james.jpg",
+    selectValue: "Dr. Arjun Mehta - General Physician",
+  },
+  {
+    id: "ananya-sharma",
+    name: "Dr. Ananya Sharma",
+    role: "Pediatrician",
+    department: "Pediatrics",
+    experience: "11 yrs exp",
+    fee: "₹600",
+    rating: "4.9",
+    reviews: 410,
+    image: "/assets/doctor-aisha.jpg",
+    selectValue: "Dr. Ananya Sharma - Pediatrician",
+  },
+  {
+    id: "rohan-kapoor",
+    name: "Dr. Rohan Kapoor",
+    role: "Dermatologist",
+    department: "Dermatology",
+    experience: "8 yrs exp",
+    fee: "₹500",
+    rating: "4.7",
+    reviews: 190,
+    image: "/assets/doctor-daniel.jpg",
+    selectValue: "Dr. Rohan Kapoor - Dermatologist",
+  },
+  {
+    id: "priya-nair",
+    name: "Dr. Priya Nair",
+    role: "Gynecologist",
+    department: "Gynecology",
+    experience: "14 yrs exp",
+    fee: "₹700",
+    rating: "4.9",
+    reviews: 360,
+    image: "/assets/doctor-priya.jpg",
+    selectValue: "Dr. Priya Nair - Gynecologist",
+  },
+  {
+    id: "vikram-desai",
+    name: "Dr. Vikram Desai",
+    role: "Orthopedic Surgeon",
+    department: "Orthopedics",
+    experience: "15 yrs exp",
+    fee: "₹900",
+    rating: "4.8",
+    reviews: 300,
+    image: "/assets/doctor-omar.jpg",
+    selectValue: "Dr. Vikram Desai - Orthopedic Surgeon",
+  },
+  {
+    id: "neha-kulkarni",
+    name: "Dr. Neha Kulkarni",
+    role: "Neurologist",
+    department: "Neurology",
+    experience: "10 yrs exp",
+    fee: "₹750",
+    rating: "4.8",
+    reviews: 210,
+    image: "/assets/doctor-neha.jpg",
+    selectValue: "Dr. Neha Kulkarni - Neurologist",
+  },
+  {
+    id: "aditya-rao",
+    name: "Dr. Aditya Rao",
+    role: "ENT Specialist",
+    department: "ENT",
+    experience: "8 yrs exp",
+    fee: "₹550",
+    rating: "4.7",
+    reviews: 180,
+    image: "/assets/doctor-aditya.jpg",
+    selectValue: "Dr. Aditya Rao - ENT Specialist",
+  },
+  {
+    id: "sameer-joshi",
+    name: "Dr. Sameer Joshi",
+    role: "Ophthalmologist",
+    department: "Ophthalmology",
+    experience: "12 yrs exp",
+    fee: "₹650",
+    rating: "4.8",
+    reviews: 240,
+    image: "/assets/doctor-sameer.jpg",
+    selectValue: "Dr. Sameer Joshi - Ophthalmologist",
+  },
+  {
+    id: "rahul-verma",
+    name: "Dr. Rahul Verma",
+    role: "Gastroenterologist",
+    department: "Gastroenterology",
+    experience: "11 yrs exp",
+    fee: "₹700",
+    rating: "4.8",
+    reviews: 220,
+    image: "/assets/doctor-rahul.jpg",
+    selectValue: "Dr. Rahul Verma - Gastroenterologist",
+  },
+];
+
+export const APPOINTMENT_DOCTOR_OPTIONS = [
+  "Dr. Meera Iyer - Cardiologist",
+  "Dr. Arjun Mehta - General Physician",
+  "Dr. Ananya Sharma - Pediatrician",
+  "Dr. Rohan Kapoor - Dermatologist",
+  "Dr. Priya Nair - Gynecologist",
+  "Dr. Vikram Desai - Orthopedic Surgeon",
+  "Dr. Sanjay Verma - Cardiologist",
+  "Dr. Neha Kulkarni - Neurologist",
+  "Dr. Aditya Rao - ENT Specialist",
+  "Dr. Sameer Joshi - Ophthalmologist",
+  "Dr. Rahul Verma - Gastroenterologist",
+];
+
+export const DEPARTMENTS = [
+  "Pediatrics",
+  "Gynecology",
+  "Cardiology",
+  "Neurology",
+  "ENT",
+  "Ophthalmology",
+  "Gastroenterology",
+  "General Medicine",
+] as const;
+
+export const DEPARTMENT_DOCTORS: Record<string, string> = {
+  Pediatrics: "Dr. Ananya Sharma - Pediatrician",
+  Gynecology: "Dr. Priya Nair - Gynecologist",
+  Cardiology: "Dr. Meera Iyer - Cardiologist",
+  Neurology: "Dr. Neha Kulkarni - Neurologist",
+  ENT: "Dr. Aditya Rao - ENT Specialist",
+  Ophthalmology: "Dr. Sameer Joshi - Ophthalmologist",
+  Gastroenterology: "Dr. Rahul Verma - Gastroenterologist",
+  "General Medicine": "Dr. Arjun Mehta - General Physician",
+};
+
+export const TIME_SLOTS = [
+  "09:00 AM",
+  "09:30 AM",
+  "10:00 AM",
+  "10:30 AM",
+  "11:00 AM",
+  "11:30 AM",
+  "12:00 PM",
+  "12:30 PM",
+  "01:00 PM",
+  "01:30 PM",
+  "02:00 PM",
+  "02:30 PM",
+  "03:00 PM",
+  "03:30 PM",
+  "04:00 PM",
+  "04:30 PM",
+  "05:00 PM",
+  "05:30 PM",
+  "06:00 PM",
+];
